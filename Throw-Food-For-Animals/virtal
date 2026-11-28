@@ -1,1 +1,9 @@
+local StarterGui = game:GetService("StarterGui")
+
+StarterGui:SetCore("SendNotification", {
+    Title = "Loading",
+    Text = "Launching Throw Food For Animals script...",
+    Duration = 7,
+})
+
 loadstring(game:HttpGet("https://api.obscuravm.com/scripts/5347588265653472676"))()
