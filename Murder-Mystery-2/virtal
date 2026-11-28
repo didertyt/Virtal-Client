@@ -1,1 +1,9 @@
+local StarterGui = game:GetService("StarterGui")
+
+StarterGui:SetCore("SendNotification", {
+    Title = "Loading",
+    Text = "Launching Murder Mystery 2 script...",
+    Duration = 7,
+})
+
 loadstring(game:HttpGet("https://api.obscuravm.com/scripts/5716875882656163320"))()
