@@ -1,1 +1,10 @@
+local StarterGui = game:GetService("StarterGui")
+
+StarterGui:SetCore("SendNotification", {
+    Title = "Loading",
+    Text = "Launching Purple Edition...",
+    Duration = 7,
+})
+
+
 loadstring(game:HttpGet("https://api.obscuravm.com/scripts/6190352321157321743"))()
